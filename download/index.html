@@ -2,14 +2,110 @@
 <html>
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Download TextRizz</title>
+<style>
+ * { margin: 0; padding: 0; box-sizing: border-box; }
+ body {
+   background: #000;
+   color: #fff;
+   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+   min-height: 100vh;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   padding: 30px 20px;
+   text-align: center;
+ }
+ .arrow {
+   position: fixed;
+   top: 20px;
+   right: 20px;
+   font-size: 60px;
+   animation: bounce 1s infinite alternate;
+ }
+ @keyframes bounce {
+   from { transform: translateY(0); }
+   to { transform: translateY(-10px); }
+ }
+ .logo {
+   font-size: 36px;
+   font-weight: 900;
+   letter-spacing: 2px;
+   background: linear-gradient(135deg, #a855f7, #ec4899);
+   -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+   margin-bottom: 30px;
+ }
+ h1 {
+   font-size: 28px;
+   font-weight: 800;
+   margin-bottom: 12px;
+ }
+ p {
+   color: #aaa;
+   font-size: 16px;
+   margin-bottom: 30px;
+   line-height: 1.5;
+ }
+ .steps {
+   background: #fff;
+   color: #000;
+   border-radius: 20px;
+   padding: 24px 20px;
+   width: 100%;
+   max-width: 340px;
+ }
+ .step {
+   display: flex;
+   align-items: flex-start;
+   gap: 14px;
+   margin-bottom: 18px;
+   text-align: left;
+ }
+ .step:last-child { margin-bottom: 0; }
+ .num {
+   background: #a855f7;
+   color: #fff;
+   width: 28px;
+   height: 28px;
+   border-radius: 50%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-weight: 700;
+   font-size: 14px;
+   flex-shrink: 0;
+ }
+ .step-text {
+   font-size: 15px;
+   font-weight: 500;
+   line-height: 1.4;
+   padding-top: 4px;
+ }
+ .step-text b { font-weight: 700; }
+</style>
 <script>
-  var ua = navigator.userAgent;
-  if (/android/i.test(ua)) {
-    window.location.href = "https://play.google.com/store/apps/details?id=com.growthvaultllc.textrizz";
-  } else {
-    window.location.href = "https://apps.apple.com/us/app/textrizz-stop-getting-ghosted/id6764484157";
-  }
+ var ua = navigator.userAgent || navigator.vendor || window.opera;
+ var isTikTok = /musical_ly|tiktok/i.test(ua);
+ var isAndroid = /android/i.test(ua);
+
+ if (!isTikTok) {
+   if (isAndroid) {
+     window.location.href = "https://play.google.com/store/apps/details?id=com.growthvaultllc.textrizz";
+   } else {
+     window.location.href = "https://apps.apple.com/us/app/textrizz-stop-getting-ghosted/id6764484157";
+   }
+ }
 </script>
 </head>
-<body></body>
-</html>
+<body>
+ <div class="arrow">↗</div>
+ <div class="logo">TEXTRIZZ</div>
+ <h1>Open in Your Browser</h1>
+ <p>To download the app, please open this page in Safari or Chrome.</p>
+ <div class="steps">
+   <div class="step">
+     <div class="num">1</div>
+     <div class="step-text">Tap the <b>three dots
